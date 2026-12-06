@@ -1,0 +1,37 @@
+# Segredos e credenciais — nunca versionar
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+secrets.*
+local.settings.json
+*.publishsettings
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Dados locais (usar apenas dados públicos e pequenos no repositório)
+*.csv
+*.parquet
+*.xlsx
+*.zip
+data/raw/
+data/tmp/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
